@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<metadata>
+	<view title="SQL 2 Excel Section">
+		<message>
+			<![CDATA[This view shows the categories in a specified SQL 2 Excel Section. Specify which section you want to show in the paremeters to the right.]]>
+		</message>
+	</view>
+</metadata>

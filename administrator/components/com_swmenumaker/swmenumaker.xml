@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<install type="component" version="1.5.0">
+    <name>swMenuMaker</name>
+    <version>2.2</version>
+    <creationDate>15/04/2008</creationDate>
+    <author>Sean White</author>
+    <authorEmail>sean@swmenupro.com</authorEmail>
+    <authorUrl>http://www.swmenupro.com</authorUrl>
+    <copyright>This Component is Proprietry Software</copyright>
+    <license></license>
+    <description>Joomla 1.5 Menu Management Component</description>
+
+	
+
+     <administration>
+	  <menu >swMenuMaker</menu>
+
+
+
+	  
+ <files folder="admin">
+		
+        
+          	<filename>admin.swmenumaker.html.php</filename>
+			<filename>admin.swmenumaker.php</filename>
+			<filename>readme.txt</filename>
+			
+			<filename>js/wz_tooltip.js</filename>
+			
+			<filename>language/english.php</filename>
+			<filename>language/default.ini</filename>
+			
+			<filename>images/blank.png</filename>
+			<filename>images/swmenumaker_logo_small.gif</filename>
+			<filename>images/swmenupro_footer.png</filename>
+			
+			<filename>images/info.png</filename>
+			<filename>images/smallblue-tab.png</filename>
+			<filename>images/smallwhite-tab.png</filename>
+			
+			<filename>css/swmenumaker.css</filename>
+			
+			<filename>mm/actions.js</filename>
+			<filename>mm/DynamicTree.css</filename>
+			<filename>mm/DynamicTree.js</filename>
+			<filename>mm/DynamicTreeBuilder.js</filename>
+			<filename>mm/ie5.js</filename>
+			<filename>mm/plugins.js</filename>
+			
+			<filename>mm/images/down.png</filename>
+			<filename>mm/images/left.png</filename>
+			<filename>mm/images/right.png</filename>
+			<filename>mm/images/tree.gif</filename>
+			<filename>mm/images/tree-branch.gif</filename>
+			<filename>mm/images/tree-doc.gif</filename>
+			<filename>mm/images/tree-folder.gif</filename>
+			<filename>mm/images/tree-folder-open.gif</filename>
+			<filename>mm/images/tree-leaf.gif</filename>
+			<filename>mm/images/tree-leaf-end.gif</filename>
+			<filename>mm/images/tree-node.gif</filename>
+			<filename>mm/images/tree-node-end.gif</filename>
+			<filename>mm/images/tree-node-open.gif</filename>
+			<filename>mm/images/tree-node-open-end.gif</filename>
+			<filename>mm/images/up.png</filename>
+
+        </files>
+      
+       
+    </administration>
+
+</install>
+

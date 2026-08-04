@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<install version="1.5" type="plugin" group="content">
+	<name>Content - akJoomGallery</name>
+	<author>Amit Singh</author>
+	<creationDate>July 2008</creationDate>
+	<copyright>(C) 2008 Amit Singh. All rights reserved.</copyright>
+	<license>This Joomla! plugin is licensed GNU/GPL http://www.gnu.org/licenses/gpl-2.0.html GNU/GPL.</license>
+	<authorEmail>thecancerus@gmail.com</authorEmail>
+	<authorUrl>http://amiworks.co.in/talk</authorUrl>
+	<version>1.1.0</version>
+	<description><![CDATA[
+<style type="text/css" media="all">
+<!--
+.extension_container {padding:0px 0px 4px 0px;}
+.extension_container ul,
+.extension_container ol {margin:4px 16px;padding:0px;}
+.extension_container ul li,
+.extension_container ol li {margin:2px 8px 2px 0px;padding:0px;}
+h1 {clear:both;margin:0px 0px 12px 0px;padding:0px 0px 1px 0px;color:#C64934;font-size:17px;border-bottom:1px dotted #505050;}
+.title {margin:4px 0px;font-size:12px;font-weight:bold;}
+.red {color:#C64934;}
+-->
+</style>
+<div class="extension_container">
+  <h1><a target="_blank" title="Visit Amiworks!" href="http://amiworks.co.in/talk/akJoomGallery">"akJoomGallery" Plugin v1.0</a></h1>
+  <a target="_blank" title="Visit the official project website!" href="http://amiworks.co.in/talk/"><img style="float:right;background:#fff;border:1px solid #ccc;padding:2px;margin:0px 0px 2px 8px;" src="../mambots/content/akJoomGallery/images/logo.gif" border="0" alt="Logo" /></a> Adding image galleries inside your Joomla! pages is now super simple with the "<b>akJoomGallery</b>" Plugin. Just add for example <b class="red">{akgallery}</b> inside any article and all images in that page will be automatically presented a "lightbox" popup to display the original images it is linked with, when user clicks on any image.
+  <br />
+  So, now you don't need some big gallery component, you can just insert the image that you need on the page using joomla itself, you control how the images will show on the page. So you can add images, description as you need on any page, without worrying about, the gallery. When your use clicks on any of the images he will see nice lightbox popup, with focus on the image, which they can use to browse the images.<br />
+  <br />
+  Future releases will have more choices about gallery style etc. <br />
+  <br />
+  <h1>USAGE INSTRUCTIONS</h1>
+  The concept is simple. You want to add image galleries inside your articles (content items)! So, create a new content item (or open an existing one) and simply insert <b class="red">{akgallery}</b>, anywhere, then simply insert the images in whatever sequence you want. Just remmber to wrap the images with an anchor tag with href pointing to url of original image that you want to display, You can style the thumbnails as you choose!<br />for example <b class='red'><a href="http://pathto/orignalimage.jpg" title="description that will b shown below each image inside lightbox"><img src="path to thumbnail image" border=0></a></b>
+  <br />
+  You can have as many images as you want inside each content item.<br />
+   <br />
+  <h1>TROUBLESHOOTING</h1>
+   If you need any help just <a href="http://amiworks.co.in/talk/akJoomGallery/#comments" title="get help for akJoomgallery">leave a comment</a>	at the <a href="http://amiworks.co.in/talk/akJoomGallery" title="visit Joomla gallery page">akJoomGallery</a> webpage.
+  <br /><br />
+  <h1>CHANGELOG</h1>
+  Version 1.1.0 (released on July 5th, 2008)
+  <ol>
+	<li>updated the prettyPhoto to version 2.1.2</li>
+	<li>updated jQuery to version 1.2.6</li>
+  </ol>
+  Version 1.0.0 (released on May 15th, 2008)
+  <ol>
+	<li>First release of the plugin.</li>
+  </ol>
+ 
+  <br />
+  <h1>CREDITS</h1>
+  The "akJoomGallery" Plugin from AmiWorks uses "<a target="_blank" title="prettyPhoto" href="http://www.no-margin-for-errors.com/projects/prettyPhoto/">prettyPhoto</a>" (developed by Stephane Caron), which is a jQuery implentation of the famous "Lightbox" script.<br />
+  <br />
+  <h1>FOR INFO, UPDATES, REQUESTS &amp; CONTACT</h1>
+  Check out <a target="_blank" title="Visit Amiworks!" href="http://amiworks.co.in/talk">AmiWorks.co.in</a>, the official website of this Joomla extension.<br />
+  <br />
+  At <a target="_blank" title="Visit Amiworks!" href="http://amiworks.co.in/talk">AmiWorks.co.in </a> you can always download the latest software updates as well as post comments, requests or even discuss the extension.<br />
+  <br />
+  
+  <b>Thank you for your support!</b><br />
+  <br />
+  <strong style="color:#C64934;">This extension is released under the GNU/GPL license.</strong><br />
+  <br />
+</div>
+		]]></description>
+	<files>
+		<filename plugin="akJoomGallery">akJoomGallery.php</filename>
+		<folder>akJoomGallery</folder>
+	</files>
+	<languages>
+	</languages>
+	<params>
+	</params>
+</install>

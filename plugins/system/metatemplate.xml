@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<install version="1.5.2" type="plugin" group="system" method="upgrade">
+	<name>System - MetaTemplate</name>
+	<author>Stephen Brandon</author>
+	<creationDate>November 2009</creationDate>
+	<copyright>Copyright (C) 2009 Stephen Brandon. All rights reserved.</copyright>
+	<license>GPL</license>
+	<authorEmail>stephen@brandonitconsulting.co.uk</authorEmail>
+	<authorUrl>www.brandonitconsulting.co.uk</authorUrl>
+	<version>1.0</version>
+	<description>Dynamically control the choice of templates.</description>
+	<files>
+		<filename plugin="metatemplate">metatemplate.php</filename>
+	</files>
+	<params>
+	</params>
+</install>

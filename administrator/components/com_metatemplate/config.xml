@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?> 
+
+<config menu="hide"> 
+	<params addpath="/administrator/components/com_metatemplate/elements"> 
+
+	    <param name="timezone" type="moretimezones" label="Time zone" default="default" description="Set the nearest city in your time zone. Setting a time zone here will keep Daylight Savings time accurate, unlike the main Joomla time zone setting in Global Configuration."/>
+	
+		<param name="suffix" type="text" label="Suffix for duplicated templates" default="_new" description="When you duplicate a template, this suffix will be appended to the name of the original template to make the new name." size="5" />
+		
+		<param name="vmfix" type="radio" label="Front page POST fix" default="1" description="This option performs a bugfix for VirtueMart and any other component that does POST requests to plain index.php instead of index.php option-com_whatever Itemid-xxx. This fixes the problem where templates assigned only to the front page end up being used on VirtueMart pages that are called with POST requests.">
+			<option value="1">On</option>
+			<option value="0">Off</option>
+		</param>
+
+	</params> 
+</config> 

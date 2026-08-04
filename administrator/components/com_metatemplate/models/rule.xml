@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- based on com_weblinks/models/weblink.xml -->
+<model>
+
+	<params group="details">	
+	
+	    <param name="use_geoip" type="list" default="0" label="Enable GeoIP/GeoCity"
+	           description="Whether or not to try to load the GeoIP country database, look up the client IP address and convert to a 2-letter country code in the $fromCountryId variable.">
+	      <option value="0">Disabled</option>
+	      <option value="1">GeoIP Country (free or commercial)</option>
+	      <option value="2">GeoLite City (free)</option>
+	      <option value="3">GeoCity (commercial)</option>
+	    </param>
+
+	    <param name="language_option" type="list" default="2" label="$language handling"
+	           description="How will MetaTemplate calculate the language to return in $language ?">
+	      <option value="2">Joomla front-end language</option>
+	      <option value="0">Browsers preferred language</option>
+	      <option value="1">Most preferred language from supplied list</option>
+	    </param>
+
+	    <param name="language_preferred" type="text" size="30" default="" label="Preferred list of languages" description="Comma-separated list of preferred language codes, lower case. If 'Most preferred language from supplied list' is specified above, then $language will contain the language from this list that appears highest in the browser's preferred language settings. E.g. a browser may be set up for ar,fr. If you only test for the first language in the list, but have no content to display for Arabic (ar), you might miss the opportunity to present your French (fr) content. So by specifying a list of the languages you do cater for here, MetaTemplate will return the one that ranks highest for a particular visitor. If 'Strict language comparison' is turned off, then specifying a major language here (e.g. fr) will match any variants of that in the user's browser, such as fr-fr, fr-ch, fr-be or plain fr. EXAMPLE: de,fr-fr,fr-be,cs" />
+
+	    <param name="language_compare_strict" type="radio" default="1" label="Strict language comparison"
+	           description="For use with 'Most preferred language from supplied list' above. If turned off, then specifying a major language here (e.g. fr) will match any variants of that in the user's browser, such as fr-fr, fr-ch, fr-be or plain fr.">
+	      <option value="0">Off</option>
+		  <option value="1">On</option>
+	    </param>
+	
+	    <param name="honour_gpc" type="radio" default="0" label="Honour template set in session/cookies/GET/POST"
+	           description="Some modules and components set the cookie in a session / cookie / GET or POST request, in a variable named $template or $joomla_template. If you enable this option, any stored template name will be set as the default before this rule is executed.">
+	      <option value="0">Off</option>
+		  <option value="1">On</option>
+	    </param>
+	
+	</params>
+
+
+
+	<params group="quick" addpath="/administrator/components/com_metatemplate/elements">
+
+	    <param name="cookieset" type="list" default="0" label="Detect Cookie/Session variable"
+	           description="This allows you to pick up the results of rules on previous page loads.">
+	      <option value="0">## Ignore ##</option>
+	      <option value="sess_a">Session variable A</option>
+	      <option value="sess_b">Session variable B</option>
+	      <option value="sess_c">Session variable C</option>
+	      <option value="sess_d">Session variable D</option>
+	      <option value="1">Permanent cookie A</option>
+	      <option value="2">Permanent cookie B</option>
+	      <option value="3">Permanent cookie C</option>
+	      <option value="4">Permanent cookie D</option>
+	    </param>
+	
+	
+	    <param name="include_countries" type="text" size="30" default="" label="Only these countries" description="Comma-separated list of countries to include for this template. All other countries will be excluded. e.g. nz,au,sg. Requires a GeoIP database to be installed, and enabled above." />
+	    <param name="exclude_countries" type="text" size="30" default="" label="Exclude these countries" description="Comma-separated list of countries to exclude for this template e.g. fr,de,be. Requires a GeoIP database to be installed, and enabled above." />
+
+		<param name="random" type="textsuffix" default="" size="4" label="Random probability" description="Percentage probability that the rule will succeed, e.g. 50. Leave blank or set to 100 to remove randomness." suffix="%" />
+		
+	</params>
+	
+
+	<params group="succeedactions" addpath="/administrator/components/com_metatemplate/elements">
+
+	    <param name="succeed_name" type="templatelist" default="" label="Set Template" description="Template to be used if the rule on the left succeeds." />
+	
+		<param name="succeed_default_menu" type="menusmenuitems" default="" label="Site Default Menu Item" disable_top="1"
+			description="Override the default menu item for the site - the page that appears when no particular page is requested. This may be used, for example, to set a different home page for different subdomains. NOTE: MetaTemplate will not automatically redirect to this menu item - for that, use the Redirect actions below. Also, this does not change the page that appears when someone clicks on a menu item named Home." />
+	
+	
+	    <param name="succeed_action1" type="list" default="0" label="Cookies / session variables 1"
+	           description="You can get MetaTemplate to set a cookie or session variable, to remember the result of this rule for next time. Then you can set up another rule to detect this cookie or session variable, and set a template accordingly.">
+	      <option value="0">## Ignore ##</option>
+	      <option value="sess_a">Set Session variable A</option>
+	      <option value="sess_b">Set Session variable B</option>
+	      <option value="sess_c">Set Session variable C</option>
+	      <option value="sess_d">Set Session variable D</option>
+	      <option value="xsess_a">Remove Session variable A</option>
+	      <option value="xsess_b">Remove Session variable B</option>
+	      <option value="xsess_c">Remove Session variable C</option>
+	      <option value="xsess_d">Remove Session variable D</option>
+	      <option value="xx_sess">Remove Session variables A-D</option>
+	      <option value="1">Set permanent cookie A</option>
+	      <option value="2">Set permanent cookie B</option>
+	      <option value="3">Set permanent cookie C</option>
+	      <option value="4">Set permanent cookie D</option>
+	      <option value="5">Remove permanent cookie A</option>
+	      <option value="6">Remove permanent cookie B</option>
+	      <option value="7">Remove permanent cookie C</option>
+	      <option value="8">Remove permanent cookie D</option>
+	      <option value="9">Remove permanent cookies A-D</option>
+	    </param>
+
+	    <param name="succeed_action2" type="list" default="0" label="Cookies / session variables 2"
+	           description="You can get MetaTemplate to set a cookie or session variable, to remember the result of this rule for next time. Then you can set up another rule to detect this cookie or session variable, and set a template accordingly.">
+	      <option value="0">## Ignore ##</option>
+	      <option value="sess_a">Set Session variable A</option>
+	      <option value="sess_b">Set Session variable B</option>
+	      <option value="sess_c">Set Session variable C</option>
+	      <option value="sess_d">Set Session variable D</option>
+	      <option value="xsess_a">Remove Session variable A</option>
+	      <option value="xsess_b">Remove Session variable B</option>
+	      <option value="xsess_c">Remove Session variable C</option>
+	      <option value="xsess_d">Remove Session variable D</option>
+	      <option value="xx_sess">Remove Session variables A-D</option>
+	      <option value="1">Set permanent cookie A</option>
+	      <option value="2">Set permanent cookie B</option>
+	      <option value="3">Set permanent cookie C</option>
+	      <option value="4">Set permanent cookie D</option>
+	      <option value="5">Remove permanent cookie A</option>
+	      <option value="6">Remove permanent cookie B</option>
+	      <option value="7">Remove permanent cookie C</option>
+	      <option value="8">Remove permanent cookie D</option>
+	      <option value="9">Remove permanent cookies A-D</option>
+	    </param>
+	
+		<param name="succeed_php" type="textarea" class="text_area fullwidth" rows="4" default="" label="Run PHP" description="PHP code to execute when the rule succeeds" />
+			
+	    <param name="succeed_rule" type="radio" default="0" label="and"
+	           description="What next? If you quit processing, the template will be set to the template specified above. If you continue processing, then the next rule in the chain will be tried, and this may override any template you specified above.">
+	      <option value="0">Stop processing</option>
+	      <option value="1">Process next rule in chain</option>
+	      <option value="2">Redirect...</option>
+	    </param>
+	
+		<param name="succeed_redirect" type="menusmenuitems" default="" label="redirect page..." disable_top="1"
+			description="Redirect to this page if the rule succeeds" />
+	
+		<param name="succeed_redirect_url" type="text" size="30" default="" label="redirect url..." description="Redirect to this url if the rule succeeds. Requires full URL (http://...)" />
+	
+	</params>
+
+
+	<params group="failactions" addpath="/administrator/components/com_metatemplate/elements">
+	
+	    <param name="fail_name" type="templatelist" default="" label="Set Template" description="Template to be used if the rule on the left fails." />
+
+		<param name="fail_default_menu" type="menusmenuitems" default="" label="Site Default Menu Item" disable_top="1"
+			description="Override the default menu item for the site - the page that appears when no particular page is requested. This may be used, for example, to set a different home page for different subdomains. NOTE: MetaTemplate will not automatically redirect to this menu item - for that, use the Redirect actions below. Also, this does not change the page that appears when someone clicks on a menu item named Home." />
+
+	    <param name="fail_action1" type="list" default="0" label="Cookies / session variables 1"
+	           description="You can get MetaTemplate to set a cookie or session variable, to remember the result of this rule for next time. Then you can set up another rule to detect this cookie or session variable, and set a template accordingly.">
+	      <option value="0">## Ignore ##</option>
+	      <option value="sess_a">Set Session variable A</option>
+	      <option value="sess_b">Set Session variable B</option>
+	      <option value="sess_c">Set Session variable C</option>
+	      <option value="sess_d">Set Session variable D</option>
+	      <option value="xsess_a">Remove Session variable A</option>
+	      <option value="xsess_b">Remove Session variable B</option>
+	      <option value="xsess_c">Remove Session variable C</option>
+	      <option value="xsess_d">Remove Session variable D</option>
+	      <option value="xx_sess">Remove Session variables A-D</option>
+	      <option value="1">Set permanent cookie A</option>
+	      <option value="2">Set permanent cookie B</option>
+	      <option value="3">Set permanent cookie C</option>
+	      <option value="4">Set permanent cookie D</option>
+	      <option value="5">Remove permanent cookie A</option>
+	      <option value="6">Remove permanent cookie B</option>
+	      <option value="7">Remove permanent cookie C</option>
+	      <option value="8">Remove permanent cookie D</option>
+	      <option value="9">Remove permanent cookies A-D</option>
+	    </param>
+
+	    <param name="fail_action2" type="list" default="0" label="Cookies / session variables 2"
+	           description="You can get MetaTemplate to set a cookie or session variable, to remember the result of this rule for next time. Then you can set up another rule to detect this cookie or session variable, and set a template accordingly.">
+	      <option value="0">## Ignore ##</option>
+	      <option value="sess_a">Set Session variable A</option>
+	      <option value="sess_b">Set Session variable B</option>
+	      <option value="sess_c">Set Session variable C</option>
+	      <option value="sess_d">Set Session variable D</option>
+	      <option value="xsess_a">Remove Session variable A</option>
+	      <option value="xsess_b">Remove Session variable B</option>
+	      <option value="xsess_c">Remove Session variable C</option>
+	      <option value="xsess_d">Remove Session variable D</option>
+	      <option value="xx_sess">Remove Session variables A-D</option>
+	      <option value="1">Set permanent cookie A</option>
+	      <option value="2">Set permanent cookie B</option>
+	      <option value="3">Set permanent cookie C</option>
+	      <option value="4">Set permanent cookie D</option>
+	      <option value="5">Remove permanent cookie A</option>
+	      <option value="6">Remove permanent cookie B</option>
+	      <option value="7">Remove permanent cookie C</option>
+	      <option value="8">Remove permanent cookie D</option>
+	      <option value="9">Remove permanent cookies A-D</option>
+	    </param>
+
+		<param name="fail_php" type="textarea" rows="4" class="text_area fullwidth" default="" label="Run PHP" description="PHP code to execute when the rule fails" />
+
+	    <param name="fail_rule" type="radio" default="1" label="and"
+	           description="What next if this rule failed? If you quit processing, the template will be set to the template specified above. If you continue processing, then the next rule in the chain will be tried, and this may override any template you specified above.">
+	      <option value="0">Stop processing</option>
+	      <option value="1">Process next rule in chain</option>
+	      <option value="2">Redirect...</option>
+	    </param>
+	
+		<param name="fail_redirect" type="menusmenuitems" default="" label="redirect page..." disable_top="1"
+			description="Redirect to this page if the rule fails" />
+	
+		<param name="fail_redirect_url" type="text" size="30" default="" label="redirect url..." description="Redirect to this url if the rule fails. Requires full URL (http://...)" />
+	
+	</params>
+	
+	
+</model>

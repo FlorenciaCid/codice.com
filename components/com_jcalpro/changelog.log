@@ -1,0 +1,181 @@
+                              JCal Pro 2 changelog
+
+
+                         (30/09/09 23:24 - build #191)
+
+
+2009-09-30
+     [bug] Multi-days events may be displayed on wrong date, or disappear, under
+           some combinations of site and server timezones and dst
+           Tracker #17992
+     [bug] All day events may be displayed on wrong days on monthly view
+           Tracker #18188
+     [bug] Incorrect database selection when searching events based on last
+           update date. May affect rss feeds
+2009-09-29
+     [chg] Added php 5.3 compatibility
+           Tracker #18047
+2009-09-27
+     [chg] In Latest events module, no text is displayed when there is no
+           upcoming events but user has defined number of events to display to 0
+           Tracker #18033
+     [bug] Search plugin would return default language version of event, instead
+           of current language (when Joomfish installed)
+           Tracker #17965
+     [bug] Categories view would show count of all events, even if Show past
+           events is switched off
+           Tracker #18005
+     [bug] Missing strings in some languages files for theme manager
+           Tracker #18121
+     [bug] Approval field not displayed in event form on the front-end, for
+           non-admin users
+           Tracker #18092
+2009-09-07
+     [chg] Added loading joomla html library to search plugin for use together
+           with Advanced search plugin
+           Tracker #17940
+     [bug] Bad translation for e-mail field name in German language files
+           Tracker #17911
+2009-08-11
+     [bug] Importing iCalendar from url would not work - also added some cases
+           of importing recurring events (from iCalendar)
+           Tracker #17434
+     [chg] Moved hardcoded strong tags to css in default theme
+           Tracker #17514
+2009-08-10
+     [bug] Flex module does not initially open correct pane if some panes are
+           disabled
+           Tracker #16966
+     [chg] Bad French language wording for all-day events
+     [bug] Rss feed body does not show description but title instead
+           Tracker #17546
+     [bug] All-day events still show start times if "Show start times only" is
+           activated
+           Tracker #17250
+     [bug] Incorrect tooltip in Flex module backend
+           Tracker #17268
+     [bug] User does not see his own event in CB/JS tabs
+           Tracker #17440
+     [bug] Undefined offset notice display on approval page when changing
+           display setting
+           Tracker #17442
+2009-08-03
+     [bug] Incorrect timezone handling for timezones with uneven offsets (ie
+           +04:30)
+2009-07-26
+     [bug] Fixed privacy label when editing event in the backend
+     [chg] Improved handling of user own events restrictions for Community
+           Builder and Joomsocial plugins
+     [chg] Removed legacy compare functions, conflicting with older versions of
+           CB
+     [chg] Improved navigation through various views and events, conserving
+           current date while navigating
+           Tracker #17324
+     [new] Added return url logic to Add event for a given day from the main
+           Monthly view
+     [bug] Wrong routing of URL prevents date pre-filling when adding a new
+           evetn from monthly view, using the small + icon on a given day
+2009-07-25
+     [chg] Changed text lable for Privacy field in backend event entry form
+           Tracker #17353
+     [new] Added new option in Flex module : show events currently on
+     [chg] Today's all-day events now appear in Latest event module as Upcoming
+           event instead of recent event
+           Tracker #17294
+     [bug] Fixed import of recurrng events from Jcal pro 1.5
+           Tracker #17270
+2009-07-21
+     [bug] Wrongly formatted administrator approval alert email for "all day"
+           and "no event date" events
+           Tracker #17281
+     [new] Added print icon on every view, can be disabled in
+2009-07-20
+     [chg] After deleting an event upon approval, we now redirect back to the
+           approval page instead of main calendar page
+           Tracker #17266
+     [bug] Flex module would not open initial panel as per backend settings, due
+           to internal refactoring of code
+           Tracker #16966
+2009-07-19
+     [chg] Refactored hcal/Rdfa microformat output in flex module using
+           decorator pattern (uses shAbstractDecorator class)
+     [chg] Integrated event import from previous JCal pro version with iCal
+           sources import page
+     [bug] All day events may display start time
+           Tracker #17250
+     [bug] Unwanted line break in default theme cause bad request to
+           event-active.gif
+           Tracker #17185
+     [chg] Changed table styling to css class for new/edit event form
+           Tracker #17209
+     [bug] sh404sef plugin does not take into account event approval, thus
+           preventing admin approval to work if sh404sef is in use
+           Tracker #17194
+2009-07-18
+     [bug] Time display off by one hour on some servers for latest events and
+           flex module, due to dst issue
+           Tracker #17189
+2009-07-17
+     [bug] iCalcreator creates empty ics file in root dir when downloading
+           events as iCal
+           Tracker #17208
+2009-07-14
+     [bug] Wrong joomla sef urls routing would prevent admin to approve, edit or
+           delete events
+           Tracker #17194
+2009-07-12
+     [bug] Correct Itemid not set on search results (correct template may not be
+           shown when clicking on event link)
+           Tracker #17146
+     [bug] Undefined index message on joomla event search  results
+           Tracker #17145
+2009-07-11
+     [new] Import of iCal events from file (*.ics) or url
+     [bug] Wrong default value for recur until value
+2009-07-07
+     [bug] Incorrect return value in iCalCreator class when parsing an ics file
+     [bug] Flex module displays All-day events on every panel
+2009-07-06
+     [chg] Disable compression routines in shajax lib, would cause utf-8
+           compatibility issues
+2009-07-05
+     [new] Added support for iCal export of events
+     [chg] Removed unneeded xmlrpc lib
+     [bug] Cat and cal translations in Latest events module are not used
+           Tracker #17066
+2009-07-04
+     [bug] Wrong SEF url on front end event approval link
+           Tracker #17039
+2009-06-25
+     [new] Added parameter to enable/disable Moovur/mollom anti-spam check
+           Tracker #16964
+     [bug] Opening state settings of flex module not respected
+           Tracker #16966
+     [new] Added default text to display when no events to show in Flex module
+           Tracker #16965
+     [chg] Default values for privacy settings in Jomsocial/CB plugins changed
+           to show only events the user owns
+           Tracker #16962
+     [bug] Special characters wrongly displayed in page title
+2009-06-24
+     [new] Added microformat on flex module output (hcalendar and RDFa)
+2009-06-18
+     [new] First alpha version release
+2009-06-17
+     [new] Added flex module
+2009-06-15
+     [chg] Replaced multiple radio button with select list in component
+           parameters
+2009-06-14
+     [new] Added Mollom anti-spam support through Moovur component
+2009-06-12
+     [new] Improved display and sorting options when viewing events in backend
+2009-06-11
+     [new] Added Community builder minical plugin
+     [new] Added Joomsocial latest event plugin
+2009-06-10
+     [new] Added Community Builder latest events plugin
+2009-06-01
+     []    Initial import.
+
+                         (30/09/09 23:24 - build #191)

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<metadata>
+	<layout title="CATALOG VIEW">
+		<message>
+			<![CDATA[CATALOG VIEW DESC]]>
+		</message>
+	</layout>
+	<state>
+		<name>Catalog view</name>
+		<description>CATALOG VIEW DESC</description>
+		<params>
+			<param name="joobase" type="sql" default="1" label="Databases" description="PARAMSELECTDB" query="SELECT id AS value, name AS joobase FROM #__joodb" />
+			<param name="where_statement" type="text" default="" size="50" label="SQL-WHERE Statement" description="SQL-WHERE Statement description" />
+			<param name="@spacer" type="spacer" default="" label="" description="" />
+			<param name="show_description" type="radio" default="0" label="Description" description="Show/Hide the Description below">
+				<option value="0">Hide</option>
+				<option value="1">Show</option>
+			</param>
+			<param name="description" type="textarea" default="" label="Description Text" rows="5" cols="30" description="Description for page"/>
+			<param name="@spacer" type="spacer" default="" label="" description="" />
+			<param name="image" type="imagelist" directory="/images/stories" hide_default="1" default="-1" label="Image" description="PARAMIMAGE" />
+			<param name="image_align" type="radio" default="right" label="Image Align" description="Alignment of the image">
+				<option value="left">Left</option>
+				<option value="right">Right</option>
+			</param>
+		</params>
+		<advanced>
+				<param name="link_titles" type="list" default="1" label="Link Titles" description="Link Titles Desc">
+						<option value="1">Yes</option>
+						<option value="0">No</option>
+				</param>
+				<param name="orderby" type="list" default="ftitle" label="Order by" description="PARAMORDERBY">
+					<option value="ftitle">Default</option>
+					<option value="fdate">Most recent first</option>
+					<option value="ftitle">Title Alphabetical</option>
+					<option value="fid">Ordering</option>
+				</param>
+				<param name="ordering" type="list" default="ASC" label="Ordering" description="Ordering options">
+					<option value="ASC">Sort Ascending</option>
+					<option value="DESC">Sort Descending</option>
+	  			</param>				
+				<param name="limit" type="text" size="5" default="10" label="Limit" description="PAGINATION_LIMIT"/>
+		</advanced>
+	</state>
+</metadata>

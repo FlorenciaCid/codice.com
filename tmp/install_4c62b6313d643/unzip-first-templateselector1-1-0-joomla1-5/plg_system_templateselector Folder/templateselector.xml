@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<install version="1.5" type="plugin" group="system">
+	<name>System - TemplateSelector</name>
+	<author>Joomler!.net</author>
+	<authorEmail>joomlers@gmail.com</authorEmail>
+	<authorUrl>http://www.joomler.net</authorUrl>
+	<creationDate>Feb 2009</creationDate>
+	<copyright>(C) 2009 Joomler!.net</copyright>
+	<license>http://www.gnu.org/licenses/gpl-2.0.html GNU/GPL</license>
+	<version>1.0.1</version>
+	<description>System TemplateSelector</description>
+	<files>
+		<filename plugin="templateselector">templateselector.php</filename>
+	</files>
+</install>

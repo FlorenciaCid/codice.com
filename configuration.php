@@ -1,0 +1,55 @@
+<?php
+class JConfig {
+	var $offline = '0';
+	var $editor = 'tinymce';
+	var $list_limit = '20';
+	var $helpurl = 'http://help.joomla.org';
+	var $debug = '0';
+	var $debug_lang = '0';
+	var $sef = '0';
+	var $sef_rewrite = '0';
+	var $sef_suffix = '0';
+	var $feed_limit = '10';
+	var $secret = 'gTyRrGTcNoePHbI3';
+	var $gzip = '0';
+	var $error_reporting = '-1';
+	var $xmlrpc_server = '0';
+	var $log_path = '/var/www/vhosts/educa-al.com.ar/httpdocs/public_html/logs';
+	var $tmp_path = '/var/www/vhosts/educa-al.com.ar/httpdocs/public_html/tmp';
+	var $live_site = '';
+	var $force_ssl = '0';
+	var $offset = '0';
+	var $caching = '0';
+	var $cachetime = '5';
+	var $cache_handler = 'file';
+	var $memcache_settings = array();
+	var $ftp_enable = '0';
+	var $ftp_host = '127.0.0.1';
+	var $ftp_port = '21';
+	var $ftp_user = 'admin';
+	var $ftp_pass = '6985yEduCa';
+	var $ftp_root = '';
+	var $dbtype = 'mysql';
+	var $host = 'educa-al.com.ar';
+	var $user = 'educaal';
+	var $db = 'soporte_educa_al';
+	var $dbprefix = 'jos_';
+	var $mailer = 'mail';
+	var $mailfrom = 'sisayay@hotmail.com';
+	var $fromname = 'educa-al.com.ar';
+	var $sendmail = '/usr/sbin/sendmail';
+	var $smtpauth = '0';
+	var $smtpuser = '';
+	var $smtppass = '';
+	var $smtphost = 'localhost';
+	var $MetaAuthor = '1';
+	var $MetaTitle = '1';
+	var $lifetime = '15';
+	var $session_handler = 'database';
+	var $password = '6985yEduCa';
+	var $sitename = 'educa-al.com.ar';
+	var $MetaDesc = 'Punto de encuentro de los Docentes Universitarios de Comercialización y cátedras afines de Argentina y América Latina.';
+	var $MetaKeys = 'joomla, Joomla';
+	var $offline_message = 'El sitio está desactivado por tareas de mantenimiento  Por favor, vuelva más tarde.';
+}
+?>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<metadata>
+	<layout title="SQL 2 Excel Category - List of Workbooks">
+		<message>
+			<![CDATA[This view shows a list of Workbooks in a specified SQL 2 Excel Category]]>
+		</message>
+	</layout>
+	<state>
+		<name>SQL 2 Excel Parameters</name>
+		<description>This view shows a list of Workbooks in a specified SQL 2 Excel Category</description>
+		<params> 
+			<param name="cid" type="sql" default="1" label="Select Category" query="SELECT a.id AS value, CONCAT( b.title, ' > ', a.title ) as cid FROM #__sql2excel_categories a LEFT JOIN #__sql2excel_sections b ON a.section=b.id WHERE a.published=1 ORDER BY cid" description="VIEW_SECT_ID_DESCR"/>
+		</params>
+	</state>
+</metadata>
+

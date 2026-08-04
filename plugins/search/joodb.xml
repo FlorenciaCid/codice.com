@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<install version="1.5" type="plugin" group="search">
+	<name>Search - JooDB</name>
+	<author>Dirk Hoeschen - computer * daten * netze : feenders</author>
+	<creationDate>Oct 2009</creationDate>
+	<copyright>Copyright (C)2009 computer * daten * netze : feenders. All rights reserved.</copyright>
+	<license>GNU/GPL v3</license>
+	<authorEmail>hoeschen@feenders.de</authorEmail>
+	<authorUrl>http://joodb.feenders.de</authorUrl>
+	<version>1.0b</version>
+	<description>
+	    <![CDATA[
+		<h3>You have successfully installed the JooDatabase searchplugin</h3>
+		<p>The plugin searches in all enabled JooDB Databases using the Joomla standard search.</p>
+		<p style="color: #d40000; font-weight: bold;">Remember... you must enable the plugin in the Joomla plugin manager after install!</p>
+		]]>
+	</description>
+	<files>
+		<filename plugin="joodb">joodb.php</filename>
+	</files>
+	<params>
+		<param name="search_limit" type="text" size="5" default="20" label="Search Limit" description="Number of search-items to return per database"/>
+	</params>
+</install>

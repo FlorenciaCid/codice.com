@@ -1,0 +1,393 @@
+<?xml version="1.0" encoding="utf-8"?>
+<install type="component" version="1.5.0">
+	<name>sql2excel</name>
+	<!-- The following elements are optional and free of formatting conttraints -->
+	<creationDate>Apr 17 2010</creationDate>
+	<author>Joomla-R-Us</author>
+	<authorEmail>info@Joomla-R-Us.com</authorEmail>
+	<authorUrl>http://Joomla-R-Us.com</authorUrl>
+	<copyright>Joomla-R-Us, Joomla-R-Us.com</copyright>
+	<license>GNU/GPLv3</license>
+	<version>2.1.0</version>
+	<description><![CDATA[<h1>SQL 2 Excel by Joomla-R-Us</h1><p>This Component allows you to define queries and assemble them into downloadable Excel workbooks.</p><p> Please refer to <a href="http://Joomla-R-Us.com">http://Joomla-R-Us.com</a> for more information.]]></description>
+
+	<!-- Site Main File Copy Section -->
+	<files folder="site">	
+		<filename>controller.php</filename>
+		<filename>index.html</filename>
+		<filename>router.php</filename>
+		<filename>sql2excel.php</filename>
+		<filename>assets/index.html</filename>
+		<filename>assets/css/index.html</filename>
+		<filename>assets/css/preview.css</filename>
+		<filename>assets/css/sql2excel-olive.css</filename>
+		<filename>assets/css/sql2excel-silver-grad.css</filename>
+		<filename>assets/css/sql2excel-tealblue.css</filename>
+		<filename>assets/images/index.html</filename>
+		<filename>assets/images/btn-bg-silver-grad.png</filename>
+		<filename>assets/images/category_sm.png</filename>
+		<filename>assets/images/download-icon.png</filename>
+		<filename>assets/images/loading_01.gif</filename>
+		<filename>assets/images/preview-icon.png</filename>
+		<filename>assets/images/sql2excel-head-silver-grad.png</filename>
+		<filename>assets/images/up.png</filename>
+		<filename>assets/js/index.html</filename>
+		<filename>assets/js/cba.js</filename>
+		<filename>assets/js/preview.js</filename>
+		<filename>controllers/index.html</filename>
+		<filename>controllers/download.php</filename>
+		<filename>controllers/preview.php</filename>			
+		<filename>helpers/excel_writer.php</filename>
+		<filename>helpers/helper.php</filename>
+		<filename>helpers/index.html</filename>
+		<filename>helpers/parms.php</filename>
+		<filename>helpers/query.php</filename>		
+		<filename>helpers/PEAR/index.html</filename>
+		<filename>helpers/PEAR/INSTALL</filename>
+		<filename>helpers/PEAR/LICENSE</filename>
+		<filename>helpers/PEAR/package.dtd</filename>
+		<filename>helpers/PEAR/PEAR_joomlarus.php</filename>
+		<filename>helpers/PEAR/PEAR5_joomlarus.php</filename>
+		<filename>helpers/PEAR/README</filename>
+		<filename>helpers/PEAR/System.php</filename>
+		<filename>helpers/PEAR/template.spec</filename>
+		<filename>helpers/PEAR/Writer_joomlarus.php</filename>
+		<filename>helpers/PEAR/Console/Getopt.php</filename>
+		<filename>helpers/PEAR/OLE/ChainedBlockStream.php</filename>
+		<filename>helpers/PEAR/OLE/OLE.php</filename>
+		<filename>helpers/PEAR/OLE/PPS.php</filename>
+		<filename>helpers/PEAR/OLE/PPS/File.php</filename>
+		<filename>helpers/PEAR/OLE/PPS/Root.php</filename>
+		<filename>helpers/PEAR/OS/Guess.php</filename>
+		<filename>helpers/PEAR/PEAR/Autoloader.php</filename>
+		<filename>helpers/PEAR/PEAR/Builder.php</filename>
+		<filename>helpers/PEAR/PEAR/ChannelFile.php</filename>
+		<filename>helpers/PEAR/PEAR/Command.php</filename>
+		<filename>helpers/PEAR/PEAR/Common.php</filename>
+		<filename>helpers/PEAR/PEAR/Config.php</filename>
+		<filename>helpers/PEAR/PEAR/Dependency2.php</filename>
+		<filename>helpers/PEAR/PEAR/DependencyDB.php</filename>
+		<filename>helpers/PEAR/PEAR/Downloader.php</filename>
+		<filename>helpers/PEAR/PEAR/ErrorStack.php</filename>
+		<filename>helpers/PEAR/PEAR/Exception.php</filename>
+		<filename>helpers/PEAR/PEAR/FixPHP5PEARWarnings.php</filename>
+		<filename>helpers/PEAR/PEAR/Frontend.php</filename>
+		<filename>helpers/PEAR/PEAR/Installer.php</filename>
+		<filename>helpers/PEAR/PEAR/PackageFile.php</filename>
+		<filename>helpers/PEAR/PEAR/Packager.php</filename>
+		<filename>helpers/PEAR/PEAR/Registry.php</filename>		
+		<filename>helpers/PEAR/PEAR/REST.php</filename>
+		<filename>helpers/PEAR/PEAR/RunTest.php</filename>
+		<filename>helpers/PEAR/PEAR/Validate.php</filename>
+		<filename>helpers/PEAR/PEAR/XMLParser.php</filename>
+		<filename>helpers/PEAR/PEAR/ChannelFile/Parser.php</filename>
+		<filename>helpers/PEAR/PEAR/Command/Auth.php</filename>
+		<filename>helpers/PEAR/PEAR/Command/Auth.xml</filename>
+		<filename>helpers/PEAR/PEAR/Command/Build.php</filename>
+		<filename>helpers/PEAR/PEAR/Command/Build.xml</filename>
+		<filename>helpers/PEAR/PEAR/Command/Channels.php</filename>
+		<filename>helpers/PEAR/PEAR/Command/Channels.xml</filename>		
+		<filename>helpers/PEAR/PEAR/Command/Common.php</filename>
+		<filename>helpers/PEAR/PEAR/Command/Config.php</filename>
+		<filename>helpers/PEAR/PEAR/Command/Config.xml</filename>
+		<filename>helpers/PEAR/PEAR/Command/Install.php</filename>
+		<filename>helpers/PEAR/PEAR/Command/Install.xml</filename>
+		<filename>helpers/PEAR/PEAR/Command/Mirror.php</filename>
+		<filename>helpers/PEAR/PEAR/Command/Mirror.xml</filename>		
+		<filename>helpers/PEAR/PEAR/Command/Package.php</filename>
+		<filename>helpers/PEAR/PEAR/Command/Package.xml</filename>		
+		<filename>helpers/PEAR/PEAR/Command/Pickle.php</filename>
+		<filename>helpers/PEAR/PEAR/Command/Pickle.xml</filename>		
+		<filename>helpers/PEAR/PEAR/Command/Registry.php</filename>
+		<filename>helpers/PEAR/PEAR/Command/Registry.xml</filename>
+		<filename>helpers/PEAR/PEAR/Command/Remote.php</filename>
+		<filename>helpers/PEAR/PEAR/Command/Remote.xml</filename>		
+		<filename>helpers/PEAR/PEAR/Command/Test.php</filename>
+		<filename>helpers/PEAR/PEAR/Command/Test.xml</filename>		
+		<filename>helpers/PEAR/PEAR/Downloader/Package.php</filename>
+		<filename>helpers/PEAR/PEAR/Frontend/CLI.php</filename>
+		<filename>helpers/PEAR/PEAR/Installer/Role.php</filename>
+		<filename>helpers/PEAR/PEAR/Installer/Role/Cfg.php</filename>
+		<filename>helpers/PEAR/PEAR/Installer/Role/Cfg.xml</filename>
+		<filename>helpers/PEAR/PEAR/Installer/Role/Common.php</filename>
+		<filename>helpers/PEAR/PEAR/Installer/Role/Data.php</filename>
+		<filename>helpers/PEAR/PEAR/Installer/Role/Data.xml</filename>
+		<filename>helpers/PEAR/PEAR/Installer/Role/Doc.php</filename>
+		<filename>helpers/PEAR/PEAR/Installer/Role/Doc.xml</filename>		
+		<filename>helpers/PEAR/PEAR/Installer/Role/Ext.php</filename>
+		<filename>helpers/PEAR/PEAR/Installer/Role/Ext.xml</filename>			
+		<filename>helpers/PEAR/PEAR/Installer/Role/Php.php</filename>
+		<filename>helpers/PEAR/PEAR/Installer/Role/Php.xml</filename>				
+		<filename>helpers/PEAR/PEAR/Installer/Role/Script.php</filename>
+		<filename>helpers/PEAR/PEAR/Installer/Role/Script.xml</filename>
+		<filename>helpers/PEAR/PEAR/Installer/Role/Src.php</filename>
+		<filename>helpers/PEAR/PEAR/Installer/Role/Src.xml</filename>		
+		<filename>helpers/PEAR/PEAR/Installer/Role/Test.php</filename>
+		<filename>helpers/PEAR/PEAR/Installer/Role/Test.xml</filename>			
+		<filename>helpers/PEAR/PEAR/Installer/Role/Www.php</filename>
+		<filename>helpers/PEAR/PEAR/Installer/Role/Www.xml</filename>	
+		<filename>helpers/PEAR/PEAR/PackageFile/v1.php</filename>
+		<filename>helpers/PEAR/PEAR/PackageFile/v2.php</filename>
+		<filename>helpers/PEAR/PEAR/PackageFile/Generator/v1.php</filename>
+		<filename>helpers/PEAR/PEAR/PackageFile/Generator/v2.php</filename>
+		<filename>helpers/PEAR/PEAR/PackageFile/Parser/v1.php</filename>
+		<filename>helpers/PEAR/PEAR/PackageFile/Parser/v2.php</filename>
+		<filename>helpers/PEAR/PEAR/PackageFile/v2/rw.php</filename>
+		<filename>helpers/PEAR/PEAR/PackageFile/v2/Validator.php</filename>
+		<filename>helpers/PEAR/PEAR/REST/10.php</filename>
+		<filename>helpers/PEAR/PEAR/REST/11.php</filename>
+		<filename>helpers/PEAR/PEAR/REST/13.php</filename>
+		<filename>helpers/PEAR/PEAR/Task/Common.php</filename>
+		<filename>helpers/PEAR/PEAR/Task/Postinstallscript.php</filename>
+		<filename>helpers/PEAR/PEAR/Task/Replace.php</filename>
+		<filename>helpers/PEAR/PEAR/Task/Unixeol.php</filename>
+		<filename>helpers/PEAR/PEAR/Task/Windowseol.php</filename>
+		<filename>helpers/PEAR/PEAR/Task/Postinstallscript/rw.php</filename>
+		<filename>helpers/PEAR/PEAR/Task/Replace/rw.php</filename>
+		<filename>helpers/PEAR/PEAR/Task/Unixeol/rw.php</filename>
+		<filename>helpers/PEAR/PEAR/Task/Windowseol/rw.php</filename>
+		<filename>helpers/PEAR/PEAR/Validator/PECL.php</filename>
+		<filename>helpers/PEAR/scripts/pear.bat</filename>
+		<filename>helpers/PEAR/scripts/pear.sh</filename>
+		<filename>helpers/PEAR/scripts/pearcmd.php</filename>
+		<filename>helpers/PEAR/scripts/peardev.bat</filename>
+		<filename>helpers/PEAR/scripts/peardev.sh</filename>
+		<filename>helpers/PEAR/scripts/pecl.bat</filename>
+		<filename>helpers/PEAR/scripts/pecl.sh</filename>
+		<filename>helpers/PEAR/scripts/peclcmd.php</filename>		
+		<filename>helpers/PEAR/Spreadsheet/Excel/Writer/BIFFwriter_joomlarus.php</filename>
+		<filename>helpers/PEAR/Spreadsheet/Excel/Writer/Format_joomlarus.php</filename>
+		<filename>helpers/PEAR/Spreadsheet/Excel/Writer/Parser_joomlarus.php</filename>
+		<filename>helpers/PEAR/Spreadsheet/Excel/Writer/Validator_joomlarus.php</filename>
+		<filename>helpers/PEAR/Spreadsheet/Excel/Writer/Workbook_joomlarus.php</filename>
+		<filename>helpers/PEAR/Spreadsheet/Excel/Writer/Worksheet_joomlarus.php</filename>
+		<filename>helpers/Writer/index.html</filename>
+		<filename>helpers/Writer/BIFFwriter.php</filename>
+		<filename>helpers/Writer/Format.php</filename>
+		<filename>helpers/Writer/OLEwriter.php</filename>
+		<filename>helpers/Writer/Parser.php</filename>
+		<filename>helpers/Writer/Workbook.php</filename>
+		<filename>helpers/Writer/Worksheet.php</filename>
+		<filename>models/index.html</filename>
+		<filename>models/category.php</filename>
+		<filename>models/pre.php</filename>
+		<filename>models/section.php</filename>	
+		<filename>models/sections.php</filename>		
+		<filename>views/index.html</filename>
+		<filename>views/category/index.html</filename>
+		<filename>views/category/metadata.xml</filename>
+		<filename>views/category/view.html.php</filename>
+		<filename>views/category/tmpl/index.html</filename>
+		<filename>views/category/tmpl/default.php</filename>
+		<filename>views/category/tmpl/default.xml</filename>			
+		<filename>views/pre/index.html</filename>
+		<filename>views/pre/metadata.xml</filename>
+		<filename>views/pre/view.html.php</filename>
+		<filename>views/pre/tmpl/index.html</filename>
+		<filename>views/pre/tmpl/default.php</filename>
+		<filename>views/section/index.html</filename>
+		<filename>views/section/metadata.xml</filename>
+		<filename>views/section/view.html.php</filename>
+		<filename>views/section/tmpl/index.html</filename>
+		<filename>views/section/tmpl/default.php</filename>
+		<filename>views/section/tmpl/default.xml</filename>
+		<filename>views/sections/index.html</filename>
+		<filename>views/sections/metadata.xml</filename>
+		<filename>views/sections/view.html.php</filename>
+		<filename>views/sections/tmpl/index.html</filename>
+		<filename>views/sections/tmpl/default.php</filename>
+		<filename>views/sections/tmpl/default.xml</filename>
+	</files>	
+	
+	<install>
+		<sql>
+			<file charset="utf8" driver="mysql">sql/install.sql</file>
+		</sql>
+	</install>
+	<uninstall>
+		<sql>
+			<file charset="utf8" driver="mysql">sql/uninstall.sql</file>
+		</sql>
+	</uninstall>	
+
+
+
+  	<languages >
+  		<language tag="en-GB">site/language/en-GB/en-GB.com_sql2excel.ini</language>
+  	</languages>	
+  	
+  
+	<administration>
+		<!-- Administration Menu Section -->
+		<menu img="components/com_sql2excel/assets/images/icon-16-menu-sql2excel.png">SQL 2 Excel</menu>
+		<submenu>
+			<menu  img="components/com_sql2excel/assets/images/icon-16-menu-cp.png" link="option=com_sql2excel">Control Panel</menu>
+			<menu  img="components/com_sql2excel/assets/images/icon-16-menu-section.png" link="option=com_sql2excel&amp;view=sqlexcelsections">Sections</menu>
+			<menu  img="components/com_sql2excel/assets/images/icon-16-menu-category.png"  link="option=com_sql2excel&amp;view=sqlexcelcategories">Categories</menu>
+			<menu  img="components/com_sql2excel/assets/images/icon-16-menu-worksheet.gif" link="option=com_sql2excel&amp;view=sqlexcelworksheets">Worksheets</menu>
+			<menu  img="components/com_sql2excel/assets/images/icon-16-menu-workbook.png" link="option=com_sql2excel&amp;view=sqlexcelworkbooks">Workbooks</menu>
+			<menu  img="components/com_sql2excel/assets/images/icon-16-menu-database.png" link="option=com_sql2excel&amp;view=sqlexceldatabases">Databases</menu>
+			<menu  img="components/com_sql2excel/assets/images/icon-16-menu-schedule.png" link="option=com_sql2excel&amp;view=sqlexcelschedules">Schedules</menu>			
+			<menu  img="components/com_sql2excel/assets/images/icon-16-menu-settings.png" link="option=com_sql2excel&amp;view=sqlexcelsettings">Settings</menu>
+			<menu  img="components/com_sql2excel/assets/images/icon-16-menu-info.png" link="option=com_sql2excel&amp;view=sqlexcelabout">About</menu>
+		</submenu>
+		
+	
+		
+		<!-- Administration Main File Copy Section -->
+		<!-- Note the folder attribute: This attribute describes the folder
+			to copy FROM in the package to install therefore files copied
+			in this section are copied from /admin/ in the package -->
+		<files folder="admin">
+			<!-- Site Main File Copy Section -->
+			<filename>sql2excel.php</filename>
+			<filename>index.html</filename>
+			<filename>controller.php</filename>
+			<filename>config.xml</filename>
+			<filename>sql/index.html</filename>
+			<filename>sql/install.sql</filename>
+			<filename>sql/uninstall.sql</filename>			
+			<filename>assets/custom.css</filename>
+			<filename>assets/sql2excel.css</filename>
+			<filename>assets/white.css</filename>
+			<filename>assets/images/add-sample-data.png</filename>
+			<filename>assets/images/arrow-32-up.png</filename>
+			<filename>assets/images/arrow-32-down.png</filename>
+			<filename>assets/images/arrow-32-left.png</filename>
+			<filename>assets/images/arrow-32-right.png</filename>
+			<filename>assets/images/check_for_updates.png</filename>
+			<filename>assets/images/sql2excel_logo.gif</filename>
+			<filename>assets/images/sql2excel_logo_48.gif</filename>
+			<filename>assets/images/icon-16-menu-database.png</filename>
+			<filename>assets/images/icon-16-menu-category.png</filename>
+			<filename>assets/images/icon-16-menu-cp.png</filename>
+			<filename>assets/images/icon-16-menu-info.png</filename>			
+			<filename>assets/images/icon-16-menu-schedule.png</filename>
+			<filename>assets/images/icon-16-menu-section.png</filename>
+			<filename>assets/images/icon-16-menu-settings.png</filename>
+			<filename>assets/images/icon-16-menu-sql2excel.png</filename>
+			<filename>assets/images/icon-16-menu-workbook.png</filename>
+			<filename>assets/images/icon-16-menu-worksheet.gif</filename>
+			<filename>assets/images/icon-32-exportxml.png</filename>
+			<filename>assets/images/icon-32-importxml.png</filename>
+			<filename>assets/images/icon-48-databases.png</filename>
+			<filename>assets/images/icon-48-categories.png</filename>
+			<filename>assets/images/icon-48-about.png</filename>
+			<filename>assets/images/icon-48-schedules.png</filename>
+			<filename>assets/images/icon-48-sections.png</filename>
+			<filename>assets/images/icon-48-settings.png</filename>
+			<filename>assets/images/icon-48-workbooks.png</filename>			
+			<filename>assets/images/icon-48-worksheets.gif</filename>
+			<filename>assets/images/required.gif</filename>
+			<filename>assets/images/upgrade_now.png</filename>
+			<filename>assets/js/required.js</filename>
+			<filename>assets/js/workbook.js</filename>
+			<filename>assets/js/yetii-min.js</filename>
+			<filename>controllers/index.html</filename>
+			<filename>controllers/download.php</filename>
+			<filename>controllers/sqlexcelcategory.php</filename>
+			<filename>controllers/sqlexcelimportxml.php</filename>
+			<filename>controllers/sqlexcelsampledata.php</filename>
+			<filename>controllers/sqlexcelsection.php</filename>
+			<filename>controllers/sqlexcelsettings.php</filename>
+			<filename>controllers/sqlexcelupgrade.php</filename>			
+			<filename>controllers/sqlexcelworkbook.php</filename>	
+			<filename>controllers/sqlexcelworksheet.php</filename>		
+			<filename>elements/index.html</filename>
+			<filename>elements/parmheading.php</filename>
+			<filename>help/index.html</filename>
+			<filename>help/en-GB/index.html</filename>
+			<filename>help/en-GB/curve1.gif</filename>
+			<filename>help/en-GB/curve2.gif</filename>
+			<filename>help/en-GB/curve3.gif</filename>
+			<filename>help/en-GB/curve4.gif</filename>
+			<filename>help/en-GB/curve5.gif</filename>
+			<filename>help/en-GB/curve6.gif</filename>
+			<filename>help/en-GB/curve7.gif</filename>
+			<filename>help/en-GB/curve8.gif</filename>
+			<filename>help/en-GB/curve9.gif</filename>
+			<filename>help/en-GB/curve10.gif</filename>
+			<filename>help/en-GB/Joomla-R-Us-logo-05.png</filename>
+			<filename>help/en-GB/sql2excel_help.html</filename>
+			<filename>helpers/common.php</filename>
+			<filename>helpers/sql2excel.php</filename>
+			<filename>models/sqlexcelcategories.php</filename>
+			<filename>models/sqlexcelcategory.php</filename>
+			<filename>models/sqlexcelimportxml.php</filename>
+			<filename>models/sqlexcelsections.php</filename>
+			<filename>models/sqlexcelsection.php</filename>
+			<filename>models/sqlexcelsettings.php</filename>	
+			<filename>models/sqlexcelworksheet.php</filename>
+			<filename>models/sqlexcelworksheets.php</filename>			
+			<filename>models/sqlexcelworkbook.php</filename>
+			<filename>models/sqlexcelworkbooks.php</filename>			
+			<filename>models/index.html</filename>
+			<filename>tables/index.html</filename>
+			<filename>tables/sqlexcelsection.php</filename>
+			<filename>tables/sqlexcelcategory.php</filename>			
+			<filename>tables/sqlexcelworksheet.php</filename>
+			<filename>tables/sqlexcelworkbook.php</filename>
+			<filename>views/sqlexcelcategories/view.html.php</filename>			
+			<filename>views/sqlexcelcategories/index.html</filename>
+			<filename>views/sqlexcelcategories/tmpl/index.html</filename>
+			<filename>views/sqlexcelcategories/tmpl/default.php</filename>
+			<filename>views/sqlexcelcategory/view.html.php</filename>			
+			<filename>views/sqlexcelcategory/index.html</filename>
+			<filename>views/sqlexcelcategory/tmpl/index.html</filename>
+			<filename>views/sqlexcelcategory/tmpl/form.php</filename>
+			<filename>views/sqlexceldatabases/view.html.php</filename>
+			<filename>views/sqlexceldatabases/index.html</filename>
+			<filename>views/sqlexceldatabases/tmpl/index.html</filename>
+			<filename>views/sqlexceldatabases/tmpl/default.php</filename>				
+			<filename>views/sql2excel/view.html.php</filename>			
+			<filename>views/sql2excel/index.html</filename>
+			<filename>views/sql2excel/tmpl/index.html</filename>
+			<filename>views/sql2excel/tmpl/default.php</filename>
+			<filename>views/sqlexcelabout/view.html.php</filename>			
+			<filename>views/sqlexcelabout/index.html</filename>
+			<filename>views/sqlexcelabout/tmpl/index.html</filename>
+			<filename>views/sqlexcelabout/tmpl/default.php</filename>	
+			<filename>views/sqlexcelimportxml/view.html.php</filename>			
+			<filename>views/sqlexcelimportxml/index.html</filename>
+			<filename>views/sqlexcelimportxml/tmpl/index.html</filename>
+			<filename>views/sqlexcelimportxml/tmpl/default.php</filename>	
+			<filename>views/sqlexcelschedules/view.html.php</filename>			
+			<filename>views/sqlexcelschedules/index.html</filename>
+			<filename>views/sqlexcelschedules/tmpl/index.html</filename>
+			<filename>views/sqlexcelschedules/tmpl/default.php</filename>			
+			<filename>views/sqlexcelsection/view.html.php</filename>			
+			<filename>views/sqlexcelsection/index.html</filename>
+			<filename>views/sqlexcelsection/tmpl/index.html</filename>
+			<filename>views/sqlexcelsection/tmpl/form.php</filename>				
+			<filename>views/sqlexcelsections/view.html.php</filename>			
+			<filename>views/sqlexcelsections/index.html</filename>
+			<filename>views/sqlexcelsections/tmpl/index.html</filename>
+			<filename>views/sqlexcelsections/tmpl/default.php</filename>
+			<filename>views/sqlexcelsettings/view.html.php</filename>			
+			<filename>views/sqlexcelsettings/index.html</filename>
+			<filename>views/sqlexcelsettings/tmpl/index.html</filename>
+			<filename>views/sqlexcelsettings/tmpl/default.php</filename>					
+			<filename>views/sqlexcelworkbook/view.html.php</filename>			
+			<filename>views/sqlexcelworkbook/index.html</filename>
+			<filename>views/sqlexcelworkbook/tmpl/index.html</filename>
+			<filename>views/sqlexcelworkbook/tmpl/form.php</filename>			
+			<filename>views/sqlexcelworkbooks/view.html.php</filename>			
+			<filename>views/sqlexcelworkbooks/index.html</filename>
+			<filename>views/sqlexcelworkbooks/tmpl/index.html</filename>
+			<filename>views/sqlexcelworkbooks/tmpl/default.php</filename>
+			<filename>views/sqlexcelworksheet/view.html.php</filename>			
+			<filename>views/sqlexcelworksheet/index.html</filename>
+			<filename>views/sqlexcelworksheet/tmpl/index.html</filename>
+			<filename>views/sqlexcelworksheet/tmpl/form.php</filename>						
+			<filename>views/sqlexcelworksheets/view.html.php</filename>			
+			<filename>views/sqlexcelworksheets/index.html</filename>
+			<filename>views/sqlexcelworksheets/tmpl/index.html</filename>
+			<filename>views/sqlexcelworksheets/tmpl/default.php</filename>			
+		</files>
+		
+		<languages >
+			<language tag="en-GB">site/language/en-GB/en-GB.com_sql2excel.ini</language>	
+  		</languages>	
+		
+	</administration>
+</install>
